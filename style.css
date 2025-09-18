@@ -1,30 +1,92 @@
-/* Root typography settings */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 html{
-/*   set the following properties: 
-  font-size - this will be the base font size for the site
-  font-family - this will be the base font-family for the site
-  line-height - base line height, generally should be in the range 1.5-1.8 
-  color- primary text color for the site
-  background-color - primary background color for the site */
-
-  
+  color: white;
+  font-family: "Lato", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.6; 
 }
-
 /* General heading styles */
 h1, h2, h3, h4, h5, h6{
-  set font styles for all of your headings, for example font-weight, line-height, font-family
+  font-family: "Playfair Display", serif;
 }
 
+body{
+  background: #adb9c9;
+  margin: 60px;
+}
 /* Specific element text styles */
 h1{
-  /*   this is the page title */
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  border: 1px solid bisque;
+  border-radius:10px;
+  text-align:center;
+  background-color: bisque;
+  color: black;
 }
 
 h2{
-  
+  font-family: "Playfair Display", serif;
+  font-weight: 200;
+  color: rgb(255, 206, 145);
 }
 
 p{
-
+  font-family: "DM Sans", sans-serif;
   margin-bottom: 1rem; /* optional but usually good to have a space between paragraphs */
+}
+header{
+  position:absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  padding: 30px 40px;
+  background-color: #533727;
+}
+.site-title{
+  color:whitesmoke;
+  font-family:"Playfair Display", serif;
+  font-style: italic;
+  font-size: 35px;
+  font-weight: 600;
+}
+.site-title,nav,.nav{
+  display:inline;
+  justify-content: space-between;
+  padding: 20px;
+
+}
+nav{
+   margin-right: 0%;
+   width: 100%;
+}
+ul.nav{
+  gap:30px;
+  list-style-type:none;
+}
+
+a{
+  font-family:"Lato", sans-serif;
+  color:bisque;
+  text-decoration:none;
+  font-size:18px;
+}
+.home-content{
+  margin-top: 10rem;
+  border: 1px solid bisque;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #374258;
+}
+
+a:visited{
+  color:gold;
+}
+a:hover{
+  color:aquamarine;
+}
+footer{
+  margin:20px;
+  color: black;
 }
